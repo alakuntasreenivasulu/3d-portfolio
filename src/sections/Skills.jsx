@@ -17,7 +17,7 @@ const skillGroups = [
     number: "02",
     title: "BACKEND",
     description: "Creating reliable server-side applications.",
-    skills: ["Python", "Flask", "Node.js", "Express.js", "Java", "PHP"],
+    skills: ["Python", "Flask", "Node.js", "Express.js"],
   },
   {
     number: "03",
